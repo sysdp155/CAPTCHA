@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "gRcHrzqtkSs=",
+  "success": true,
+  "projectFilePath": "E:\\7.projects\\CAPTCHA\\CaptchaOcr\\CaptchaOcr.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\a\\.nuget\\packages\\microsoft.win32.systemevents\\10.0.2\\microsoft.win32.systemevents.10.0.2.nupkg.sha512",
+    "C:\\Users\\a\\.nuget\\packages\\system.drawing.common\\10.0.2\\system.drawing.common.10.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}

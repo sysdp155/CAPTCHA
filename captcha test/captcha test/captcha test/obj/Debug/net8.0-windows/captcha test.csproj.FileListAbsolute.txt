@@ -1,0 +1,16 @@
+C:\Users\Arb\source\repos\captcha test\captcha test\bin\Debug\net8.0-windows\captcha test.exe
+C:\Users\Arb\source\repos\captcha test\captcha test\bin\Debug\net8.0-windows\captcha test.deps.json
+C:\Users\Arb\source\repos\captcha test\captcha test\bin\Debug\net8.0-windows\captcha test.runtimeconfig.json
+C:\Users\Arb\source\repos\captcha test\captcha test\bin\Debug\net8.0-windows\captcha test.dll
+C:\Users\Arb\source\repos\captcha test\captcha test\bin\Debug\net8.0-windows\captcha test.pdb
+C:\Users\Arb\source\repos\captcha test\captcha test\obj\Debug\net8.0-windows\captcha_test.Form1.resources
+C:\Users\Arb\source\repos\captcha test\captcha test\obj\Debug\net8.0-windows\captcha test.csproj.GenerateResource.cache
+C:\Users\Arb\source\repos\captcha test\captcha test\obj\Debug\net8.0-windows\captcha test.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Arb\source\repos\captcha test\captcha test\obj\Debug\net8.0-windows\captcha test.AssemblyInfoInputs.cache
+C:\Users\Arb\source\repos\captcha test\captcha test\obj\Debug\net8.0-windows\captcha test.AssemblyInfo.cs
+C:\Users\Arb\source\repos\captcha test\captcha test\obj\Debug\net8.0-windows\captcha test.csproj.CoreCompileInputs.cache
+C:\Users\Arb\source\repos\captcha test\captcha test\obj\Debug\net8.0-windows\captcha test.dll
+C:\Users\Arb\source\repos\captcha test\captcha test\obj\Debug\net8.0-windows\refint\captcha test.dll
+C:\Users\Arb\source\repos\captcha test\captcha test\obj\Debug\net8.0-windows\captcha test.pdb
+C:\Users\Arb\source\repos\captcha test\captcha test\obj\Debug\net8.0-windows\captcha test.genruntimeconfig.cache
+C:\Users\Arb\source\repos\captcha test\captcha test\obj\Debug\net8.0-windows\ref\captcha test.dll

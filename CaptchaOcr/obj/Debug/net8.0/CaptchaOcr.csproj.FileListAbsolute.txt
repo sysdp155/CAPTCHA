@@ -1,0 +1,12 @@
+E:\7.projects\CAPTCHA\CaptchaOcr\bin\Debug\net8.0\CaptchaOcr.deps.json
+E:\7.projects\CAPTCHA\CaptchaOcr\bin\Debug\net8.0\CaptchaOcr.dll
+E:\7.projects\CAPTCHA\CaptchaOcr\bin\Debug\net8.0\CaptchaOcr.pdb
+E:\7.projects\CAPTCHA\CaptchaOcr\obj\Debug\net8.0\CaptchaOcr.csproj.AssemblyReference.cache
+E:\7.projects\CAPTCHA\CaptchaOcr\obj\Debug\net8.0\CaptchaOcr.GeneratedMSBuildEditorConfig.editorconfig
+E:\7.projects\CAPTCHA\CaptchaOcr\obj\Debug\net8.0\CaptchaOcr.AssemblyInfoInputs.cache
+E:\7.projects\CAPTCHA\CaptchaOcr\obj\Debug\net8.0\CaptchaOcr.AssemblyInfo.cs
+E:\7.projects\CAPTCHA\CaptchaOcr\obj\Debug\net8.0\CaptchaOcr.csproj.CoreCompileInputs.cache
+E:\7.projects\CAPTCHA\CaptchaOcr\obj\Debug\net8.0\CaptchaOcr.dll
+E:\7.projects\CAPTCHA\CaptchaOcr\obj\Debug\net8.0\refint\CaptchaOcr.dll
+E:\7.projects\CAPTCHA\CaptchaOcr\obj\Debug\net8.0\CaptchaOcr.pdb
+E:\7.projects\CAPTCHA\CaptchaOcr\obj\Debug\net8.0\ref\CaptchaOcr.dll

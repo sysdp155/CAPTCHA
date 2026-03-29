@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Arb\\source\\repos\\captcha\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{82F473AB-1389-4B8A-B98D-7C8B34B6336F}|captcha\\captcha.csproj|c:\\users\\arb\\source\\repos\\captcha\\captcha\\textcaptchaexample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82F473AB-1389-4B8A-B98D-7C8B34B6336F}|captcha\\captcha.csproj|solutionrelative:captcha\\textcaptchaexample.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82F473AB-1389-4B8A-B98D-7C8B34B6336F}|captcha\\captcha.csproj|c:\\users\\arb\\source\\repos\\captcha\\captcha\\ocr2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82F473AB-1389-4B8A-B98D-7C8B34B6336F}|captcha\\captcha.csproj|solutionrelative:captcha\\ocr2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82F473AB-1389-4B8A-B98D-7C8B34B6336F}|captcha\\captcha.csproj|c:\\users\\arb\\source\\repos\\captcha\\captcha\\class283.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82F473AB-1389-4B8A-B98D-7C8B34B6336F}|captcha\\captcha.csproj|solutionrelative:captcha\\class283.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82F473AB-1389-4B8A-B98D-7C8B34B6336F}|captcha\\captcha.csproj|c:\\users\\arb\\source\\repos\\captcha\\captcha\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82F473AB-1389-4B8A-B98D-7C8B34B6336F}|captcha\\captcha.csproj|solutionrelative:captcha\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Class283.cs",
+              "DocumentMoniker": "C:\\Users\\Arb\\source\\repos\\captcha\\captcha\\Class283.cs",
+              "RelativeDocumentMoniker": "captcha\\Class283.cs",
+              "ToolTip": "C:\\Users\\Arb\\source\\repos\\captcha\\captcha\\Class283.cs",
+              "RelativeToolTip": "captcha\\Class283.cs",
+              "ViewState": "AgIAAC0JAAAAAAAAAAAAAC4JAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T17:45:15.34Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Ocr2.cs",
+              "DocumentMoniker": "C:\\Users\\Arb\\source\\repos\\captcha\\captcha\\Ocr2.cs",
+              "RelativeDocumentMoniker": "captcha\\Ocr2.cs",
+              "ToolTip": "C:\\Users\\Arb\\source\\repos\\captcha\\captcha\\Ocr2.cs",
+              "RelativeToolTip": "captcha\\Ocr2.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAMwGYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T17:43:22.709Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TextCaptchaExample.cs",
+              "DocumentMoniker": "C:\\Users\\Arb\\source\\repos\\captcha\\captcha\\TextCaptchaExample.cs",
+              "RelativeDocumentMoniker": "captcha\\TextCaptchaExample.cs",
+              "ToolTip": "C:\\Users\\Arb\\source\\repos\\captcha\\captcha\\TextCaptchaExample.cs",
+              "RelativeToolTip": "captcha\\TextCaptchaExample.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAIAwwDsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T14:54:36.555Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Arb\\source\\repos\\captcha\\captcha\\Program.cs",
+              "RelativeDocumentMoniker": "captcha\\Program.cs",
+              "ToolTip": "C:\\Users\\Arb\\source\\repos\\captcha\\captcha\\Program.cs",
+              "RelativeToolTip": "captcha\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAcAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T14:42:17.542Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

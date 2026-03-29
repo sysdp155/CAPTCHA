@@ -1,0 +1,80 @@
+CAPTCHA CHARACTER DETECTION ANALYSIS
+=====================================
+
+Based on the SuperCaptchaSolver test results (277 samples, 27% accuracy):
+
+CHARACTERS THAT CANNOT BE DETECTED PROPERLY:
+============================================
+
+1. LOWERCASE LETTERS WITH HIGH FAILURE RATE:
+   - 'f' - frequently missing (3fGPR7→3GPR7, fKtL6→fKL6, feJm→fem, etc.)
+   - 'q' - often missing (4dkDq→4dkD, =qNJ→=N, beQJ→bQ, etc.)
+   - 'e' - frequently missing (6Dnued→6Dnud, eDRgWh→eDRgh, etc.)
+   - 'a' - often missing (6LaEu→6LEu, =WeVa=→=ea=, etc.)
+   - 'g' - confusion with other letters (6MgNR→6MNL, Kgm=L→Km=L)
+   - 'h' - missing or confused (7KRWhq→7KRh, k7QhJ→k7Qh, etc.)
+   - 'n' - confusion issues (7NPL3M→7NLL3M, JNhn→JNLn)
+   - 'r' - missing or confused (rERf=→rHf=, UtnM→UrnM)
+   - 't' - missing in some contexts (7T@f@E→7@@E, X=tE→X=E)
+   - 'u' - missing (9UV3F→9U3F, FQuWE→FuE)
+   - 'v' - missing (=VnX→=nX, dVua→du)
+   - 'w' - missing (dWMP→dMP, KWZuN→KZuN)
+   - 'k' - missing or confused (kdgPk→kLPk, KdWJ→KLJ)
+   - 'm' - missing (EmTN→EmN, PmTH→PmH)
+
+2. UPPERCASE LETTERS WITH ISSUES:
+   - 'V' - missing (6Vfk→6fk, EVdQn→EdQn)
+   - 'W' - missing (7KRWhq→7KRh, WhXK→WhK)
+   - 'Y' - missing (EU9Yd→EU9d, FeYb→FYb)
+   - 'T' - missing (K9FTX→K9FX, RFTR7→RFR7)
+   - 'J' - missing (9RJEWV→9REV, JgJNf→JgN)
+   - 'F' - confusion with other letters (GLFE7→GLU7, n9FH6m→n9ULm)
+   - 'E' - confusion (ERK9Ge→HK9Ge, F4EZ→FEZ)
+   - 'L' - confusion with other letters (HdXgRr→HLgRr, Hd7q→HLq)
+   - 'P' - missing (4PGhm7→4Phm, NPVH→NLH)
+   - 'X' - missing (6g4DXK→6g4DK, KX7M→K7M)
+
+3. DIGITS WITH PROBLEMS:
+   - '4' - missing (b7Mk4→b7Mk, nk4U→nkU, F4EZ→FEZ)
+   - '3' - missing (tF3TZ→tFTZ, hRF3mR→hRFmR)
+   - '6' - missing (fKtL6→fKL6, mFg6r→mF6r)
+   - '9' - missing (g69f→g69, ZaLMF9→ZaLMF)
+
+4. SPECIAL CHARACTERS:
+   - '@' - missing (6WP@LD→6PLD, 7T@f@E→7@@E, @e9@→@9@)
+   - '=' - missing (=qNJ→=N, QDEh→QD=)
+
+CHARACTERS THAT ARE CONFUSED WITH OTHERS:
+========================================
+
+1. COMMON CONFUSIONS:
+   - 'd' ↔ 'L' (kdgPk→kLPk, KdWJ→KLJ, Md@k→MLk)
+   - 'F' ↔ 'U' (bFDG→bUG, n9FH6m→n9ULm, GLFE7→GLU7)
+   - 'E' ↔ 'H' (ERK9Ge→HK9Ge, nHZEf→nHZH)
+   - 'P' ↔ 'L' (NPVH→NLH, NuTTmP→NuLmP)
+   - 'g' ↔ 'L' (6MgNR→6MNL, Ng@N→N@N)
+   - 'h' ↔ 'L' (7NKh→7NLh, JNhn→JNLn)
+   - 'M' ↔ 'H' (JkHM6→JkHLL, bPQMEP→bPMH)
+
+CHARACTERS THAT WORK WELL:
+=========================
+- Most numbers: 0, 1, 2, 5, 7, 8, 9 (when not at end of string)
+- Some uppercase: A, B, C, D, G, H, K, M, N, Q, R, S, Z
+- Some lowercase: b, c, i, j, l, o, p, s, y, z
+- Special: @ and = work when in middle of string
+
+ROOT CAUSES:
+===========
+1. Missing or incomplete character templates in Class283.cs
+2. Poor character segmentation - characters at end of words often missing
+3. Similar-looking characters need better discrimination
+4. Lowercase letters have fewer/worse templates than uppercase
+5. Context-dependent recognition issues (same char works in some positions, fails in others)
+
+PRIORITY FIXES FOR 95% ACCURACY:
+===============================
+1. Add comprehensive lowercase letter templates (f, q, e, a, g, h, n, r, t, u, v, w, k, m)
+2. Improve character segmentation to prevent end-character loss
+3. Add better discrimination between similar characters (d/L, F/U, E/H, P/L, g/L, h/L)
+4. Fix digit recognition at word boundaries (4, 3, 6, 9)
+5. Improve special character detection (@, =)

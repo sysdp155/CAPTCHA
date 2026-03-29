@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "2q6DusDoATk=",
+  "success": true,
+  "projectFilePath": "E:\\7.projects\\CAPTCHA\\captcha test\\captcha test\\captcha test.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\a\\.nuget\\packages\\microsoft.visualbasic\\10.3.0\\microsoft.visualbasic.10.3.0.nupkg.sha512"
+  ],
+  "logs": []
+}
